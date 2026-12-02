@@ -1,4 +1,4 @@
-# How to install StockFlow
+# How to install ByabshaOS
 
 **English** | [বাংলা](INSTALL-bn.md)
 
@@ -18,9 +18,9 @@ Pick your device:
 
 ## Android
 
-1. **Open the download link on your phone.** Tap this: [StockFlow.apk](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/StockFlow.apk). It is a big file, so use Wi-Fi if you can.
+1. **Open the download link on your phone.** Tap this: [ByabshaOS.apk](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS.apk). It is a big file, so use Wi-Fi if you can.
 2. **Wait for the download to finish.** You will see a message at the top of the screen. If the phone asks "Download this type of file?", tap **Download** or **OK**.
-3. **Tap the file.** Pull down the top of the screen and tap **StockFlow.apk**. Or open **Files** (or **My Files**), then **Downloads**, and tap **StockFlow.apk**.
+3. **Tap the file.** Pull down the top of the screen and tap **ByabshaOS.apk**. Or open **Files** (or **My Files**), then **Downloads**, and tap **ByabshaOS.apk**.
 4. **The phone may say "For your security, your phone is not allowed to install unknown apps from this source".**
    - Tap **Settings**.
    - Switch on **Allow from this source**.
@@ -28,9 +28,9 @@ Pick your device:
    This is normal. It only means the app did not come from the Play Store.
 5. **Tap Install.** Wait a few seconds.
 6. **If you see "Play Protect" or "Blocked by Play Protect":** tap **More details**, then tap **Install anyway**.
-7. **Tap Open.** StockFlow opens. Next, [create your account](#create-your-account).
+7. **Tap Open.** ByabshaOS opens. Next, [create your account](#create-your-account).
 
-Later, you will find the **StockFlow** icon on your phone like any other app.
+Later, you will find the **ByabshaOS** icon on your phone like any other app.
 
 ---
 
@@ -38,16 +38,16 @@ Later, you will find the **StockFlow** icon on your phone like any other app.
 
 You need Windows 10 or Windows 11.
 
-1. **Open the download link** in your browser (Chrome, Edge, anything): [StockFlow-Setup.exe](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/StockFlow-Setup.exe).
+1. **Open the download link** in your browser (Chrome, Edge, anything): [ByabshaOS-Setup.exe](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS-Setup.exe).
 2. **Wait for the download to finish.** Click the file name at the bottom or top of the browser, or open the **Downloads** folder.
-3. **Double-click StockFlow-Setup.exe.**
+3. **Double-click ByabshaOS-Setup.exe.**
 4. **If a blue window says "Windows protected your PC":**
    - Click **More info** (small words, in the middle).
    - Click **Run anyway**.
    This is normal for new apps.
 5. **If it asks "Do you want to allow this app to make changes?"** click **Yes**.
 6. **Follow the screen.** Click **Next**, then **Install**, then **Finish**. It takes about a minute.
-7. **StockFlow opens by itself.** You will also see a **StockFlow** icon on your desktop and in the Start menu. Next, [create your account](#create-your-account).
+7. **ByabshaOS opens by itself.** You will also see a **ByabshaOS** icon on your desktop and in the Start menu. Next, [create your account](#create-your-account).
 
 Your data is kept safe when the app updates itself later.
 
@@ -65,7 +65,7 @@ Then [create your account](#create-your-account). On a phone, you can tap the br
 
 You do this only once. Use the same email and password on your phone, computer and browser. All of them will show the same shop.
 
-1. **Open StockFlow.** Check you are connected to the internet. The first time needs it. After that the app also works without internet.
+1. **Open ByabshaOS.** Check you are connected to the internet. The first time needs it. After that the app also works without internet.
 2. **The app opens in the language of your phone or computer.** You can switch between **English** and **বাংলা** any time later in **Settings**.
 3. **Tap "New here? Create an account".**
 4. **Type your Email.** Use an email you can open (for example Gmail). You will need it if you forget your password.
@@ -78,7 +78,7 @@ You do this only once. Use the same email and password on your phone, computer a
    - **Business type**: choose the one closest to your shop. You can choose this **only once**, so choose carefully.
    - Other boxes (BIN, trade licence, address, branches) are optional. You can fill them later.
 8. **Tap Finish setup.**
-9. **Wait for approval.** The screen says **"Waiting for approval"**. The StockFlow team approves new shops. When you are told you are approved, tap **Check again**.
+9. **Wait for approval.** The screen says **"Waiting for approval"**. The ByabshaOS team approves new shops. When you are told you are approved, tap **Check again**.
 10. **Your 15-day free trial starts.** Start by adding a product, then try a sale.
 
 ### Forgot your password?
