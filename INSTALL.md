@@ -55,7 +55,7 @@ Your data is kept safe when the app updates itself later.
 
 ## In the browser
 
-You do not have to install anything. Open this in Chrome or Edge: **https://stockflow-6l3.pages.dev**
+You do not have to install anything. Open this in Chrome or Edge: **https://byabshaos.pages.dev**
 
 Then [create your account](#create-your-account). On a phone, you can tap the browser menu and choose **Add to Home screen** to keep a shortcut.
 

@@ -10,7 +10,7 @@ Inventory, sales and shop accounts for shops, wholesalers and distributors in Ba
 |---|---|---|
 | Android phone or tablet | [ByabshaOS.apk](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS.apk) | [Install on Android](INSTALL.md#android) |
 | Windows computer | [ByabshaOS-Setup.exe](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS-Setup.exe) | [Install on Windows](INSTALL.md#windows) |
-| Any browser | [Open ByabshaOS on the web](https://stockflow-6l3.pages.dev) | [Create an account](INSTALL.md#create-your-account) |
+| Any browser | [Open ByabshaOS on the web](https://byabshaos.pages.dev) | [Create an account](INSTALL.md#create-your-account) |
 
 Step-by-step guides with simple words: **[English guide](INSTALL.md)** · **[বাংলা গাইড](INSTALL-bn.md)**
 
@@ -54,7 +54,7 @@ Pages now open when you tap a card, a Back button in the header, a folded sideba
 |---|---|---|
 | অ্যান্ড্রয়েড ফোন বা ট্যাবলেট | [ByabshaOS.apk](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS.apk) | [অ্যান্ড্রয়েডে ইনস্টল](INSTALL-bn.md#অ্যান্ড্রয়েড) |
 | উইন্ডোজ কম্পিউটার | [ByabshaOS-Setup.exe](https://github.com/wr41thsec/stockflow-releases/releases/latest/download/ByabshaOS-Setup.exe) | [উইন্ডোজে ইনস্টল](INSTALL-bn.md#উইন্ডোজ) |
-| যেকোনো ব্রাউজার | [ব্রাউজারে ByabshaOS খুলুন](https://stockflow-6l3.pages.dev) | [অ্যাকাউন্ট খোলা](INSTALL-bn.md#অ্যাকাউন্ট-খুলুন) |
+| যেকোনো ব্রাউজার | [ব্রাউজারে ByabshaOS খুলুন](https://byabshaos.pages.dev) | [অ্যাকাউন্ট খোলা](INSTALL-bn.md#অ্যাকাউন্ট-খুলুন) |
 
 সহজ ভাষায় ধাপে ধাপে নির্দেশনা: **[বাংলা গাইড](INSTALL-bn.md)** · **[English guide](INSTALL.md)**
 
